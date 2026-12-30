@@ -39,3 +39,7 @@ RepoPilot never merges anything. A patch that passed sandbox verification waits 
 - When **neither** sign-in nor a token is configured (local development), the API is open and the approval endpoints are disabled entirely.
 - The GitHub App needs these repository permissions: Contents (read & write), Pull requests (read & write), Issues (read), Metadata (read).
 - Before opening the PR, RepoPilot checks that the base branch has not moved since verification, re-applies the edits to GitHub's own copy of the files, and refuses unless the result is identical to the verified diff.
+
+## Author
+
+Built by [Abdul Rehman](https://portfolio-abdul-rehman.netlify.app), AI engineer and full-stack developer.
